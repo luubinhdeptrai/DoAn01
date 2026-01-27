@@ -45,6 +45,41 @@ Sinh viên thường gặp khó khăn trong việc quản lý thời gian học,
 - [ ] Pomodoro Timer tích hợp
 - [ ] Nhóm học tập và chia sẻ tài liệu
 - [ ] Leaderboard và gamification cơ bản
+- [ ] **Real-time collaborative note-taking** (WebSocket, CRDTs cho conflict resolution)
+- [ ] **Content marketplace** (payment integration, teacher dashboard, revenue sharing)
+- [ ] **Discussion forums** (threads, comments, voting system, search)
+- [ ] **Live study sessions** (WebRTC video rooms, screen sharing, whiteboard)
+- [ ] **Notification system** (in-app, email, push notifications với preferences)
+- [ ] **Advanced search & filters** (Elasticsearch, faceted search, saved searches)
+- [ ] **API Gateway** (RESTful API cho mobile/third-party integrations)
+
+#### 🎨 ADMIN FRONTEND (Riêng biệt)
+- [ ] **Admin Dashboard Web App** - React/Vue SPA với role-based routing
+  - **User Management Module**
+    - User CRUD với pagination, sorting, filtering
+    - Bulk operations (ban/unban, email notifications)
+    - User activity timeline & session tracking
+    - Login history & security alerts
+  - **Content Moderation Module**
+    - Queue system cho pending content
+    - Automated flagging rules configuration
+    - Manual review với approve/reject workflow
+    - Copyright claim handling
+  - **Analytics & Reports Module**
+    - Real-time dashboard (Chart.js/D3.js)
+    - Custom report builder (date range, metrics selection)
+    - Export to PDF/Excel/CSV
+    - User cohort analysis
+  - **Marketplace Management**
+    - Transaction monitoring & dispute resolution
+    - Revenue reports & payout management
+    - Teacher verification workflow
+    - Pricing & commission configuration
+  - **System Settings**
+    - Feature flags management
+    - Email template editor
+    - Platform announcements
+    - Backup & restore interface
 
 #### 🟢 LOW (Mở rộng)
 - [ ] AI Tutor - chatbot giải đáp thắc mắc (AI)
@@ -122,6 +157,13 @@ Nhiều người muốn tập luyện và ăn uống lành mạnh nhưng thiếu
 - [ ] Social features: follow, share progress, challenges
 - [ ] Tích hợp wearable devices (Fitbit, Apple Watch API)
 - [ ] Achievement và gamification cơ bản
+- [ ] **Social challenges & competitions** (WebSocket real-time updates, ranking algorithms)
+- [ ] **PT/Coach marketplace** (booking system, payment, video call integration)
+- [ ] **Progress photo gallery** (image upload, timeline view, before/after comparison)
+- [ ] **Custom workout builder** (drag-and-drop exercise selector, rest timers, supersets)
+- [ ] **Social feed** (posts, comments, reactions, hashtags, explore page)
+- [ ] **Nutrition database** (comprehensive food search, barcode scanning, custom foods)
+- [ ] **Group workouts** (create sessions, invite friends, sync progress)
 
 #### 🟢 LOW (Mở rộng)
 - [ ] AI Coach - phân tích form tập qua camera
@@ -198,6 +240,13 @@ Sinh viên và người trẻ thường gặp khó khăn trong việc quản lý
 - [ ] Chia sẻ chi tiêu nhóm (đi chơi, ở ghép)
 - [ ] Export báo cáo PDF/Excel
 - [ ] Đặt mục tiêu tiết kiệm
+- [ ] **Shared wallets với real-time sync** (WebSocket, operational transformation cho conflict resolution)
+- [ ] **Debt tracking & settlement** (graph algorithms để tối ưu payment chains, notification system)
+- [ ] **Budget templates** (50/30/20 rule, Zero-based, custom templates với JSON schema)
+- [ ] **Transaction rules engine** (auto-categorization rules, split rules, recurring rules)
+- [ ] **Bill reminders** (cron jobs, push notifications, email digests)
+- [ ] **Financial reports** (custom report builder, chart library, scheduled generation)
+- [ ] **Multi-account aggregation** (consolidate from multiple wallets/banks, unified view)
 
 #### 🟢 LOW (Mở rộng)
 - [ ] AI phân loại tự động giao dịch (AI)
@@ -277,6 +326,43 @@ Sinh viên gặp khó khăn tìm việc part-time, internship phù hợp. Nhà t
 - [ ] In-app messaging giữa 2 bên
 - [ ] Review và rating (cả 2 phía)
 - [ ] Job alerts theo tiêu chí
+- [ ] **Video interview platform** (WebRTC, recording to S3, live code editor integration)
+- [ ] **ATS (Applicant Tracking System)** (kanban board, bulk email, template engine, workflow automation)
+- [ ] **Advanced search** (Elasticsearch với boolean queries, faceted filters, saved searches)
+- [ ] **Real-time chat** (WebSocket, typing indicators, read receipts, file sharing)
+- [ ] **Calendar integration** (schedule interviews, sync với Google/Outlook, reminder system)
+- [ ] **Resume builder** (drag-drop template editor, PDF generation, version control)
+- [ ] **Company pages** (media gallery, employee reviews, culture videos, job listings)
+- [ ] **Referral system** (tracking codes, reward calculation, payout management)
+
+#### 🎨 ADMIN FRONTEND (Riêng biệt)
+- [ ] **Admin Dashboard SPA** (React/Vue với TypeScript, role-based routing)
+  - **User Management Module**
+    - Employer verification workflow (document review, manual approval)
+    - Job seeker profile moderation (fake profile detection)
+    - Bulk user operations (export, suspend, email campaigns)
+    - Activity monitoring dashboard (real-time charts)
+  - **Job Posting Moderation**
+    - Queue system với priority levels
+    - Auto-flagging rules configuration (keywords, patterns)
+    - Manual review interface (approve/reject/request changes)
+    - Duplicate job detection
+  - **Dispute Resolution Center**
+    - Ticket management system
+    - Communication logs viewer
+    - Evidence upload & review
+    - Resolution workflow với escalation
+  - **Analytics Dashboard**
+    - Custom metrics builder (drag-drop)
+    - Real-time stats (active users, applications, success rate)
+    - Cohort analysis tools
+    - Revenue tracking & forecasting
+  - **Platform Configuration**
+    - Commission rate management
+    - Feature flags control
+    - Email template editor (WYSIWYG)
+    - Verification rules engine
+    - API rate limiting controls
 - [ ] AI Interview preparation (mock interview) (AI)
 - [ ] Salary prediction dựa trên skills/kinh nghiệm (AI)
 - [ ] Career path recommendation (AI)
@@ -339,6 +425,14 @@ Các cửa hàng nhỏ, quán cafe, shop online thường quản lý tồn kho t
 
 #### 🔴 HIGH (MVP - Bắt buộc)
 - [ ] Quản lý sản phẩm (CRUD, categories, variants)
+- [ ] Barcode/QR code generation cho sản phẩm
+- [ ] Multiple payment methods (cash, card, e-wallet)
+- [ ] Kitchen Display System (KDS) cho F&B
+- [ ] Table management và reservation
+- [ ] Staff shift management
+- [ ] Receipt printer integration
+- [ ] Invoice/Order templates customization
+- [ ] Real-time sync giữa nhiều POS devicesategories, variants)
 - [ ] Quản lý tồn kho (nhập/xuất kho)
 - [ ] POS cơ bản (tạo đơn hàng, thanh toán)
 - [ ] Quản lý khách hàng
@@ -354,6 +448,46 @@ Các cửa hàng nhỏ, quán cafe, shop online thường quản lý tồn kho t
 - [ ] Tích hợp thanh toán (Momo, VNPay)
 - [ ] Customer loyalty program
 - [ ] Sales analytics dashboard
+- [ ] **Multi-store management** (central inventory control, inter-store transfers, consolidated reports)
+- [ ] **Table/Order management với KDS** (WebSocket updates, table status real-time, order routing)
+- [ ] **Barcode scanning** (hardware integration, bulk scanning, inventory reconciliation)
+- [ ] **Customer loyalty program** (points calculation, tier management, reward redemption)
+- [ ] **Staff management** (shift scheduling, clock in/out, commission calculation, performance tracking)
+- [ ] **Supplier portal** (purchase orders, delivery tracking, invoice management)
+- [ ] **Receipt printer integration** (thermal printer drivers, custom receipt templates, kitchen chit printing)
+- [ ] **Payment gateway integration** (multiple providers, transaction reconciliation, refund processing)
+
+#### 🎨 ADMIN FRONTEND (Riêng biệt)
+- [ ] **Admin Dashboard SPA** (Vue/React, real-time updates với WebSocket)
+  - **Multi-Store Dashboard**
+    - Real-time sales monitoring (live transactions across stores)
+    - Store comparison charts (revenue, items sold, avg transaction)
+    - Map view với store locations & performance heatmap
+    - Quick actions (close store, emergency alerts)
+  - **Employee Management**
+    - Employee CRUD với photo upload
+    - Role & permission matrix editor
+    - Shift scheduler (drag-drop calendar, conflict detection)
+    - Performance dashboard (sales per employee, attendance)
+    - Payroll calculator (hours + commission)
+  - **Inventory Control Center**
+    - Live stock levels across all stores
+    - Stock transfer workflow (request, approve, ship, receive)
+    - Low stock alerts dashboard với auto-reorder suggestions
+    - Supplier management (contact info, price lists, order history)
+    - Inventory audit tools (variance reports, cycle counting)
+  - **Financial Reports Module**
+    - P&L statements by store/period
+    - Custom report builder (drag metrics, filters)
+    - Cash flow analysis với forecasting
+    - Tax report generation
+    - Export to Excel/PDF/QuickBooks
+  - **System Configuration**
+    - Tax rate setup by location
+    - Payment method configuration
+    - Receipt template designer (WYSIWYG)
+    - Loyalty program rules engine
+    - Hardware device management (printers, scanners)
 
 #### 🟢 LOW (Mở rộng)
 - [ ] AI demand forecasting (AI)
@@ -417,6 +551,14 @@ Sinh viên và người trẻ muốn tham gia các hoạt động, workshop, mee
 ### 📝 Chức năng theo mức độ
 
 #### 🔴 HIGH (MVP - Bắt buộc)
+- [ ] Interactive event map với venue details
+- [ ] Calendar sync (Google, Apple, Outlook)
+- [ ] Group chat cho attendees
+- [ ] Polls và surveys tích hợp
+- [ ] Waitlist management
+- [ ] Email marketing tools cho organizers
+- [ ] Check-in analytics và attendee tracking
+- [ ] Multi-day event schedule builder
 - [ ] 2 role: Organizer & Attendee
 - [ ] Tạo và quản lý sự kiện (online/offline)
 - [ ] Tìm kiếm sự kiện theo category, location, date
@@ -433,6 +575,46 @@ Sinh viên và người trẻ muốn tham gia các hoạt động, workshop, mee
 - [ ] Review và rating sau event
 - [ ] Certificates tự động cho attendees
 - [ ] Live streaming integration
+- [ ] **Virtual event platform** (WebRTC for breakout rooms, lobby system, screen sharing, recording)
+- [ ] **Sponsor management** (tier-based pricing, booth CMS, lead capture, analytics dashboard)
+- [ ] **Ticketing system** (dynamic pricing engine, promo codes, group discounts, waiting list automation)
+- [ ] **QR check-in** (mobile scanner app, badge printing integration, capacity tracking)
+- [ ] **Email marketing** (template builder, segmentation, A/B testing, analytics)
+- [ ] **Event website builder** (drag-drop editor, custom domain, SEO optimization)
+- [ ] **Networking tools** (attendee directory, 1-on-1 meeting scheduler, business card exchange)
+
+#### 🎨 ADMIN FRONTEND (Riêng biệt)
+- [ ] **Admin Dashboard SPA** (Next.js/Nuxt với SSR cho SEO)
+  - **Event Moderation Module**
+    - Queue dashboard (pending, approved, rejected)
+    - Event detail review (description, images, organizer history)
+    - Bulk approval tools
+    - Featured events management (homepage placement, category highlights)
+    - Event cloning detection
+  - **User Management**
+    - Organizer verification workflow (ID upload, business verification)
+    - KYC process tracking
+    - User tier management (free, premium, enterprise)
+    - Ban/suspension system với reason tracking
+    - Communication tools (bulk email, announcements)
+  - **Payment Oversight**
+    - Transaction monitoring dashboard (real-time)
+    - Refund processing workflow
+    - Revenue share calculator & payout scheduler
+    - Payment gateway integration settings
+    - Fraud detection alerts
+  - **Platform Analytics**
+    - Event metrics (registrations, attendance, cancellations)
+    - Category trends analysis
+    - User retention cohorts
+    - Geographic heat maps
+    - Revenue forecasting
+  - **Support Center**
+    - Ticket management system (prioritization, assignment)
+    - Live chat integration
+    - Knowledge base editor
+    - Dispute resolution workflow
+    - SLA monitoring
 
 #### 🟢 LOW (Mở rộng)
 - [ ] AI event recommendations (AI)
@@ -493,7 +675,15 @@ Doanh nghiệp, tổ chức phải xử lý nhiều tài liệu (hợp đồng, 
 
 ### 📝 Chức năng theo mức độ
 
-#### 🔴 HIGH (MVP - Bắt buộc)
+#### 🔴 HIGH (MVP - Bắ
+- [ ] Drag-and-drop multi-file upload
+- [ ] Advanced search filters (date, size, type, tags)
+- [ ] Hierarchical folder structure
+- [ ] Document preview (PDF, Word, Excel inline)
+- [ ] Audit logs và activity tracking
+- [ ] Custom metadata fields
+- [ ] Bulk operations (move, delete, tag)
+- [ ] Link sharing với expiration và password protectiont buộc)
 - [ ] Upload và quản lý tài liệu (PDF, Word, Image)
 - [ ] OCR cho tài liệu scan (AI)
 - [ ] Full-text search trong tài liệu
@@ -510,6 +700,47 @@ Doanh nghiệp, tổ chức phải xử lý nhiều tài liệu (hợp đồng, 
 - [ ] Collaboration (share, comment)
 - [ ] API để integrate với hệ thống khác
 - [ ] Batch processing
+- [ ] **E-signature workflow** (DocuSign-like, multi-party signing, certificate authority integration, audit trail)
+- [ ] **Advanced permission system** (RBAC với fine-grained controls, folder inheritance, temporary access)
+- [ ] **Document versioning** (Git-like version control, diff viewer, rollback, branch/merge)
+- [ ] **Full-text search** (Elasticsearch với fuzzy matching, OCR integration, instant results)
+- [ ] **Real-time collaboration** (WebSocket, operational transformation, presence indicators, commenting)
+- [ ] **Workflow automation** (approval workflows, conditional routing, SLA tracking, escalation rules)
+- [ ] **Document templates** (template library, variable substitution, auto-generation from data)
+- [ ] **Audit logging** (comprehensive activity logs, compliance reports, export capabilities)
+
+#### 🎨 ADMIN FRONTEND (Riêng biệt)
+- [ ] **Admin Portal** (Angular/React enterprise-grade SPA)
+  - **Organization Management**
+    - Org hierarchy builder (tree view, drag-drop)
+    - Bulk user provisioning (CSV import, AD/LDAP sync)
+    - License allocation dashboard (usage tracking, overage alerts)
+    - Custom branding per org (logo, colors, domain)
+    - SSO configuration (SAML, OAuth)
+  - **Storage Management**
+    - Real-time storage dashboard (by org/user/file type)
+    - Quota management với automatic enforcement
+    - Storage cost calculator & optimization suggestions
+    - Archive/cleanup tools (aged file detection, bulk deletion)
+    - Storage trend analysis với forecasting
+  - **Security & Compliance**
+    - Comprehensive audit log viewer (filters, export)
+    - DLP rules engine (keyword detection, regex patterns)
+    - Encryption key management (rotate, revoke)
+    - Access review workflows (periodic certification)
+    - Compliance report generator (GDPR, HIPAA, SOC2)
+  - **System Monitoring**
+    - Real-time API usage dashboard (rate limits, quotas)
+    - Performance metrics (response times, throughput)
+    - Error tracking với stack traces
+    - Integration health checks
+    - Alerting system configuration
+  - **Platform Configuration**
+    - Retention policy builder (rules engine)
+    - Backup scheduler (incremental, full, restore testing)
+    - Third-party integrations (API keys, webhooks)
+    - Email notification templates
+    - Feature flags dashboard
 
 #### 🟢 LOW (Mở rộng)
 - [ ] Chat với documents (RAG) (AI)
