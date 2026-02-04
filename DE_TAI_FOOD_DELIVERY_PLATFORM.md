@@ -112,8 +112,8 @@ Các chức năng nâng cao, bổ sung giá trị cho hệ thống sau khi hoàn
 - Đánh dấu nhà hàng và món ăn yêu thích
 - Áp dụng mã giảm giá và khuyến mãi
 - Đặt hàng lại từ lịch sử (reorder)
-- Đặt hàng nhóm (group order)
-- Đặt hàng trước theo lịch (scheduled order)
+- Đặt hàng nhóm (group order) (optional)
+- Đặt hàng trước theo lịch (scheduled order) (optional)
 - Hỗ trợ nhiều phương thức thanh toán (tiền mặt, ví điện tử, thẻ)
 - Tích điểm thưởng khách hàng thân thiết
 - Nhắn tin với nhà hàng và người giao hàng
@@ -149,9 +149,7 @@ Các chức năng mở rộng, có thể phát triển trong các phiên bản s
 - Nhận diện món ăn qua hình ảnh để tìm kiếm
 - Định giá linh hoạt theo nhu cầu (dynamic pricing)
 - Gói đăng ký bữa ăn định kỳ (subscription meal plans)
-- Đặt hàng doanh nghiệp (B2B)
-- Tích hợp với hệ thống quản lý bếp (kitchen display system)
-- Tích hợp với hệ thống POS của nhà hàng
+- Đặt hàng doanh nghiệp (B2B) 
 - Hỗ trợ đa ngôn ngữ
 - Chế độ giao diện tối (dark mode)
 
@@ -209,7 +207,6 @@ Người giao hàng bàn giao đồ ăn cho khách hàng và xác nhận hoàn t
 
 ### Mở rộng theo chiều sâu (Feature Enhancement)
 
-- Hệ thống đánh giá và xếp hạng nâng cao với phân tích đa chiều
 - Chương trình khách hàng thân thiết với nhiều cấp độ thành viên
 - Hệ thống quản lý chuỗi nhà hàng (franchise management)
 - Tích hợp với các nền tảng mạng xã hội
@@ -280,7 +277,7 @@ Dưới đây là các công nghệ được đề xuất sử dụng, có thể
 
 | Thành phần | Công nghệ đề xuất | Ghi chú |
 |------------|-------------------|---------|
-| Framework chính | NestJS (Node.js) hoặc Spring Boot (Java) | Hỗ trợ kiến trúc phân lớp tốt |
+| Framework chính | NestJS (Node.js) | Hỗ trợ kiến trúc phân lớp tốt |
 | Cơ sở dữ liệu | PostgreSQL | Relational database ổn định |
 | Bộ nhớ đệm | Redis | Caching và session management |
 | Xác thực | JWT với Passport.js | Bảo mật API |
